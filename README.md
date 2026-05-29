@@ -1,6 +1,6 @@
 # evolvefit — a fitness tracker app (kotlin multiplatform)
 
-a gym + nutrition tracking app that runs on both android and ios from one codebase. i picked this up to get my hands on **kotlin multiplatform** and **compose multiplatform** — i'd done a bit of android before but never shared UI code across platforms, so this was the project i used to figure out how that actually works.
+this was my **final exam project in my 3rd year at university**. a gym + nutrition tracking app that runs on both android and ios from one codebase. i used it to get my hands on **kotlin multiplatform** and **compose multiplatform** — i'd done a bit of android before but never shared UI code across platforms, so this was the project i used to figure out how that actually works.
 
 it tracks your workouts, logs meals and water, shows weekly progress, and suggests workout routines and meals based on your goals.
 
